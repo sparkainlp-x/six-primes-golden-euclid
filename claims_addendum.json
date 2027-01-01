@@ -1,0 +1,1 @@
+{"classical_toy":true,"expected_breaks_pinned":["C11","C12","C19","C20"],"expected_pass":["C01","C02","C03","C04","C05","C06","C07","C08","C09","C10","C13","C14","C15","C16","C17","C18"],"external_replication":0,"frozen":true,"repo":"six-primes-golden-euclid"}

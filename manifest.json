@@ -1,0 +1,30 @@
+{
+ "files": [
+  "CITATION.cff",
+  "DEEP_REVIEW.md",
+  "LICENSE",
+  "PREREGISTRATION.md",
+  "PREREG_REPAIR.md",
+  "PREREG_V2_UPGRADE.md",
+  "README.md",
+  "REPORT.md",
+  "SUMMARY.md",
+  "UPGRADE_REPORT.md",
+  "ablations/README.md",
+  "checks.py",
+  "claims_addendum.json",
+  "claims_matrix.md",
+  "poster.svg",
+  "replication-kit/README.md",
+  "replication-kit/REPORT-TEMPLATE.md",
+  "replication-kit/SEED-COMMITMENT.md",
+  "replication-kit/run_replication.py",
+  "results.json",
+  "results_repair.json",
+  "results_v2.json",
+  "results_v2_repair.json",
+  "tests/test_checks.py",
+  "upgrade.py"
+ ],
+ "count": 25
+}

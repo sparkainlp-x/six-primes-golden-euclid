@@ -1,0 +1,303 @@
+{
+ "repair": false,
+ "seeds": {
+  "28101": [
+   {
+    "id": "C01",
+    "value": {
+     "59": 1,
+     "509": 1
+    },
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C02",
+    "value": {
+     "step1": 4294967296,
+     "step2": {
+      "7": 1,
+      "23": 1,
+      "89": 1,
+      "599479": 1
+     },
+     "step3": {
+      "13": 1,
+      "5675921251466800207": 1
+     }
+    },
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C03",
+    "value": [
+     3,
+     3
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C04",
+    "value": 0.01189,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C05",
+    "value": 0.1918,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C06",
+    "value": {
+     "memory_ratio": 1001,
+     "density_gain": 0.0749
+    },
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C07",
+    "value": 0.4687,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C08",
+    "value": 2.0,
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C09",
+    "value": 30029,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C10",
+    "value": 0.000399,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C11",
+    "value": -0.000188,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "C12",
+    "value": 0.000403,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "C13",
+    "value": {
+     "phi": 0.003106,
+     "random_median": 0.001386
+    },
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C14",
+    "value": 1.608,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C15",
+    "value": 1.5,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C16",
+    "value": 0.000334,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C17",
+    "value": 0.0026,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C18",
+    "value": [
+     2.0,
+     1.983
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C19",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   },
+   {
+    "id": "C20",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   }
+  ],
+  "28102": [
+   {
+    "id": "C01",
+    "value": {
+     "59": 1,
+     "509": 1
+    },
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C02",
+    "value": {
+     "step1": 4294967296,
+     "step2": {
+      "7": 1,
+      "23": 1,
+      "89": 1,
+      "599479": 1
+     },
+     "step3": {
+      "13": 1,
+      "5675921251466800207": 1
+     }
+    },
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C03",
+    "value": [
+     3,
+     3
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C04",
+    "value": 0.01189,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C05",
+    "value": 0.1918,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C06",
+    "value": {
+     "memory_ratio": 1001,
+     "density_gain": 0.0749
+    },
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C07",
+    "value": 0.4687,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C08",
+    "value": 2.0,
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "C09",
+    "value": 30029,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C10",
+    "value": 0.000367,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C11",
+    "value": 7.2e-05,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "C12",
+    "value": -2.4e-05,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "C13",
+    "value": {
+     "phi": 0.003106,
+     "random_median": 0.001636
+    },
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C14",
+    "value": 1.608,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C15",
+    "value": 1.5,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C16",
+    "value": 0.000334,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C17",
+    "value": 0.0017,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "C18",
+    "value": [
+     2.0,
+     1.983
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "C19",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   },
+   {
+    "id": "C20",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   }
+  ]
+ }
+}

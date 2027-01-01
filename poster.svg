@@ -1,0 +1,15 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<rect width="900" height="1200" fill="#0b1026"/>
+<circle cx="450" cy="430" r="300" fill="none" stroke="#3fa7ff" stroke-width="6"/>
+<circle cx="450" cy="430" r="185" fill="none" stroke="#ffd166" stroke-width="4"/>
+<g font-family="sans-serif" font-size="54" fill="#ffffff" text-anchor="middle">
+<text x="450" y="180">2 · 3 · 5 · 7 · 11 · 13</text>
+<text x="450" y="420" font-size="72" fill="#ffd166">+ 1</text>
+<text x="450" y="500" font-size="44">59 × 509</text>
+<text x="450" y="820" font-size="40">Six small stones cannot hold the river.</text>
+<text x="450" y="880" font-size="40">They show where the water</text>
+<text x="450" y="940" font-size="40">finds a new door.</text>
+<text x="450" y="1060" font-size="34" fill="#3fa7ff">Identity AND consent · No one left behind</text>
+</g></svg>

@@ -1,0 +1,317 @@
+{
+ "repair": true,
+ "seeds": {
+  "28401": [
+   {
+    "id": "U01",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U02",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U03",
+    "value": -0.591,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U04",
+    "value": null,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U05",
+    "value": {
+     "lambda_star": 0.0
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U06",
+    "value": {
+     "rank": 4,
+     "gaps": {
+      "phi": 0.000733,
+      "sqrt2": 0.000867,
+      "e-2": 0.00094,
+      "silver-1": 0.000867,
+      "pi-3": 3e-05,
+      "sqrt3-1": 0.00037
+     }
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U07",
+    "value": 0.031,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U08",
+    "value": 1.696,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U09",
+    "value": 0.000322,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U10",
+    "value": {
+     "adv_median": 0.000322,
+     "sd": 0.000236
+    },
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U11",
+    "value": -0.948,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U12",
+    "value": [
+     0.4596,
+     0.4065,
+     0.3854
+    ],
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U13",
+    "value": {
+     "low": 0.4596,
+     "upper": 0.3854
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U14",
+    "value": {
+     "informative": 1.3,
+     "useless": 1.1
+    },
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U15",
+    "value": 2.0,
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "U16",
+    "value": 3.5,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U17",
+    "value": [
+     0.00276,
+     0.00238,
+     0.00184,
+     0.00136
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U18",
+    "value": [
+     1.5,
+     2.0,
+     3.0000000000000004
+    ],
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U19",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U20",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   }
+  ],
+  "28402": [
+   {
+    "id": "U01",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U02",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U03",
+    "value": -0.591,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U04",
+    "value": null,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U05",
+    "value": {
+     "lambda_star": 0.0
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U06",
+    "value": {
+     "rank": 4,
+     "gaps": {
+      "phi": 0.000733,
+      "sqrt2": 0.000867,
+      "e-2": 0.00094,
+      "silver-1": 0.000867,
+      "pi-3": 3e-05,
+      "sqrt3-1": 0.00037
+     }
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U07",
+    "value": -0.318,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U08",
+    "value": 1.696,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U09",
+    "value": -0.001095,
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U10",
+    "value": {
+     "adv_median": -0.001095,
+     "sd": 0.000107
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U11",
+    "value": -0.978,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U12",
+    "value": [
+     0.4596,
+     0.4065,
+     0.3854
+    ],
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U13",
+    "value": {
+     "low": 0.4596,
+     "upper": 0.3854
+    },
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U14",
+    "value": {
+     "informative": 1.3,
+     "useless": 1.1
+    },
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U15",
+    "value": 2.0,
+    "pass": true,
+    "type": "INV"
+   },
+   {
+    "id": "U16",
+    "value": 3.5,
+    "pass": false,
+    "type": "toy"
+   },
+   {
+    "id": "U17",
+    "value": [
+     0.00276,
+     0.00238,
+     0.00184,
+     0.00136
+    ],
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U18",
+    "value": [
+     1.5,
+     2.0,
+     3.0000000000000004
+    ],
+    "pass": true,
+    "type": "toy"
+   },
+   {
+    "id": "U19",
+    "value": true,
+    "pass": true,
+    "type": "analytic"
+   },
+   {
+    "id": "U20",
+    "value": 0,
+    "pass": false,
+    "type": "audit"
+   }
+  ]
+ }
+}
